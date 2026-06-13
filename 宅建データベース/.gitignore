@@ -6,3 +6,6 @@ __pycache__/
 *.py[cod]
 db.sqlite3
 staticfiles/
+node_modules/
+awscliv2.zip
+storage/logs/*
